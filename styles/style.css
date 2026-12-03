@@ -52,104 +52,69 @@ ol {
 }
 
 .content {
-  display: flex;
-  align-items: flex-end;
-  gap: 40px;
-  inline-size: 1120px;
+  gap: 30px;
+  inline-size: 1140px;
 }
 
 .result {
-  display: flex;
-  flex-direction: column;
-  flex-shrink: 0;
-  inline-size: 640px;
+  inline-size: 712px;
 }
 
 .result__video-container {
-  position: relative;
-  inline-size: 100%;
-  block-size: 360px;
-  margin-block-end: 40px;
-}
-
-.result__video {
-  inline-size: 100%;
-  block-size: 100%;
-  object-fit: cover;
+  block-size: 385px;
+  margin-block-end: 20px;
 }
 
 .search-form {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 20px;
+  gap: 40px;
+  justify-content: flex-start;
 }
 
-.search-form__fieldset {
+.search-form__fieldset:first-child {
   flex-grow: 1;
-  border: 0;
 }
 
-.content__details {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  align-self: stretch;
-  gap: 30px;
-  min-inline-size: 0;
+.search-form__fieldset-title {
+  margin-block-end: 6px;
+  font-size: 16px;
+  text-transform: none;
 }
 
-.content__list-container {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  block-size: 480px;
-  overflow-y: auto;
+.search-form__label {
+  gap: 8px;
+  font-size: 16px;
 }
 
-.content__list {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.content__list-item {
-  padding-inline: 3px;
-}
-
-.content__video-card {
-  display: flex;
-  align-items: flex-start;
+.search-form__checkbox-list {
   gap: 16px;
 }
 
-.content__video-card-thumbnail {
-  inline-size: 120px;
-  min-inline-size: 120px;
-  block-size: 90px;
-  object-fit: cover;
-  object-position: center;
+.search-form__pseudo-checkbox {
+  inline-size: 18px;
+  block-size: 18px;
 }
 
-.content__video-card-description-container {
-  flex-grow: 1;
+.search-form__textfield {
+  padding: 4px;
 }
 
-
-.search-form__fieldset-title {
-  margin-block-end: 10px;
+.search-form__submit-button {
+  inline-size: 193px;
+  block-size: 34px;
   font-weight: 700;
-  font-size: 14px;
-  line-height: 1;
-  text-transform: uppercase;
+}
+
+.content__list-container {
+  block-size: 296px;
+}
+
+.content__accent {
+  color: #4f4c4b;
 }
 
 .title {
-  font-weight: 800;
-  font-size: 72px;
-  line-height: 0.85;
-  text-transform: uppercase;
+  font-size: 75px;
+  line-height: 71px;
 }
 
 .content__accent {
